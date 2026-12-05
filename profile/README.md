@@ -1,4 +1,8 @@
-# 🌟 Solunar
+<p align="center">
+  <img src="https://raw.githubusercontent.com/solunarofcl/Assets/main/logos/solunar-logo.png" alt="Solunar Logo" width="88" />
+</p>
+
+<h1 align="center">Solunar</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/solunarofcl/Assets/main/preview/WingsofSilence_Prv.png" alt="Solunar Theme Preview" width="800" />
