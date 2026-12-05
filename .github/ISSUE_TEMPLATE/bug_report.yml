@@ -1,0 +1,24 @@
+name: Broken Selector / Layout Bug
+description: Report a Discord UI update or layout issue in Solunar
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Discord Client & Mod
+      placeholder: e.g. Vencord (Stable) / Vesktop / BetterDiscord
+    validations:
+      required: true
+  - type: input
+    id: preset
+    attributes:
+      label: Preset / Theme Used
+      placeholder: e.g. WingsofSilence.css, CobaltStorm.css
+  - type: textarea
+    id: description
+    attributes:
+      label: What looks broken?
+      description: Describe the affected UI element and attach a screenshot if possible.
+    validations:
+      required: true

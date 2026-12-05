@@ -1,0 +1,12 @@
+name: Theme Preset / Feature Suggestion
+description: Suggest a new Solunar preset, addon, or customization option
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the preset palette, wallpaper idea, or feature.
+    validations:
+      required: true
