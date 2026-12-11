@@ -14,7 +14,7 @@ body:
     id: preset
     attributes:
       label: Preset / Theme Used
-      placeholder: e.g. WingsofSilence.css, CobaltStorm.css
+      placeholder: e.g. StarlitBonsai.css, CobaltStorm.css
   - type: textarea
     id: description
     attributes:
